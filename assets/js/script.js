@@ -3,15 +3,18 @@
 
 document.addEventListener("DOMContentLoaded", function() {
     let buttons = document.getElementsByTagName("button");
+    let submitButton = document.getElementById("submit-answer");
 
     for (let button of buttons) {
         button.addEventListener("click", function() {
-            if (this.getAttribute("data-type") === "submit") {
-                alert("You clicked Submit!");
-            } else {
+            if (this.getAttribute("data-type") !== "submit") {
                 let gameType = this.getAttribute("data-type");
                 alert(`You clicked ${gameType}`);
             }
         });
     }
+
+    submitButton.addEventListener("click", function() {
+        alert("You clicked Submit!");
+    });
 });
