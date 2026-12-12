@@ -1,22 +1,33 @@
-// Wait for the DOM to finish loading before running the game
-// Get the button elements and add event listeners to them
+// Wait for the DOM to finish loading before starting the game
+if (!window.loveMathsInitialized) {
+    window.loveMathsInitialized = true;
 
-document.addEventListener("DOMContentLoaded", function() {
-    let buttons = document.getElementsByTagName("button");
-
-    for (let button of buttons) {
-        button.addEventListener("click", function() {
-            if (this.getAttribute("data-type") === "submit") {
-                checkAnswer();
-            } else {
-                let gameType = this.getAttribute("data-type");
-                runGame(gameType);
-            }
-        });
+    function initializeGame() {
+        document.addEventListener("click", handleButtonClick);
+        runGame("addition");
     }
-    runGame("addition");
 
-});
+    function handleButtonClick(event) {
+        let button = event.target.closest("button");
+
+        if (!button) {
+            return;
+        }
+
+        if (button.getAttribute("data-type") === "submit") {
+            checkAnswer();
+        } else {
+            let gameType = button.getAttribute("data-type");
+            runGame(gameType);
+        }
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", initializeGame, { once: true });
+    } else {
+        initializeGame();
+    }
+}
 
 /**
  * The main game "loop", called when the script is first loaded
@@ -80,7 +91,7 @@ function calculateCorrectAnswer() {
     } else if (operator === "x") {
         return [operand2 * operand1, "multiplication"];
     } else if (operator === "/") {
-        return [operand2 / operand1, "division"];
+        return [operand1 / operand2, "division"];
     } else {
         alert(`Unimplemented operator ${operator}`);
         throw `Unimplemented operator ${operator}. Aborting!`;
@@ -131,7 +142,15 @@ function displayMultiplyQuestion(operand1, operand2) {
     document.getElementById('operator').textContent = "x";
 }
 function displayDivideQuestion(operand1, operand2) {
-    document.getElementById('operand1').textContent = operand1 > operand2 ? operand1 : operand2;
-    document.getElementById('operand2').textContent = operand1 > operand2 ? operand2 : operand1;
+    let dividend = operand1 > operand2 ? operand1 : operand2;
+    let divisor = operand1 > operand2 ? operand2 : operand1;
+
+    dividend = dividend - (dividend % divisor);
+    if (dividend === 0) {
+        dividend = divisor;
+    }
+
+    document.getElementById('operand1').textContent = dividend;
+    document.getElementById('operand2').textContent = divisor;
     document.getElementById('operator').textContent = "/";
 }
