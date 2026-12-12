@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Love Maths desktop and mobile mockups</title>
+  <desc id="desc">Visual mockups of the maths game using its slate, pale blue-grey and operation-button colours.</desc>
+  <rect width="1200" height="760" fill="#f4f6f8"/>
+  <text x="40" y="42" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#445361">Love Maths - Visual mockups</text>
+
+  <g font-family="Arial, sans-serif" fill="#445361">
+    <rect x="35" y="65" width="770" height="660" rx="14" fill="#fff" stroke="#c4cbd0" stroke-width="2"/>
+    <text x="58" y="101" font-size="20" font-weight="700">Desktop</text>
+    <rect x="60" y="120" width="720" height="565" fill="#fff" stroke="#d7dde1"/>
+    <path d="M92 181 C92 157 125 157 137 177 C149 157 182 157 182 181 C182 200 137 225 137 225 C137 225 92 200 92 181Z" fill="#445361"/>
+    <text x="198" y="198" font-size="38" font-weight="600">Love Maths</text>
+    <rect x="90" y="238" width="660" height="330" rx="4" fill="#e6ecf0"/>
+    <g stroke-width="8" fill="#fff">
+      <circle cx="185" cy="308" r="43" stroke="#008000"/>
+      <circle cx="335" cy="308" r="43" stroke="#0000ff"/>
+      <circle cx="485" cy="308" r="43" stroke="#ffa500"/>
+      <circle cx="635" cy="308" r="43" stroke="#ff0000"/>
+    </g>
+    <g font-size="40" font-weight="700" text-anchor="middle">
+      <text x="185" y="322" fill="#008000">+</text>
+      <text x="335" y="322" fill="#0000ff">-</text>
+      <text x="485" y="322" fill="#ffa500">x</text>
+      <text x="635" y="322" fill="#ff0000">/</text>
+    </g>
+    <g font-size="14" text-anchor="middle">
+      <text x="185" y="370">addition</text><text x="335" y="370">subtraction</text>
+      <text x="485" y="370">multiplication</text><text x="635" y="370">division</text>
+    </g>
+    <text x="420" y="444" text-anchor="middle" font-size="43">24 + 14 = ?</text>
+    <rect x="380" y="464" width="80" height="42" rx="3" fill="#fff" stroke="#c4cbd0"/>
+    <rect x="340" y="514" width="160" height="40" rx="18" fill="#445361"/>
+    <text x="420" y="540" text-anchor="middle" font-size="14" fill="#fff" letter-spacing="1">SUBMIT ANSWER</text>
+    <text x="270" y="610" text-anchor="middle" font-size="18">Correct Answers <tspan fill="#008000" font-weight="700">0</tspan></text>
+    <text x="560" y="610" text-anchor="middle" font-size="18">Incorrect Answers <tspan fill="#d00" font-weight="700">0</tspan></text>
+
+    <rect x="830" y="65" width="335" height="660" rx="22" fill="#fff" stroke="#c4cbd0" stroke-width="2"/>
+    <text x="852" y="101" font-size="20" font-weight="700">Mobile</text>
+    <rect x="850" y="120" width="295" height="565" fill="#fff" stroke="#d7dde1"/>
+    <path d="M890 160 C890 146 909 146 916 157 C923 146 942 146 942 160 C942 171 916 185 916 185 C916 185 890 171 890 160Z" fill="#445361"/>
+    <text x="1015" y="170" text-anchor="middle" font-size="24" font-weight="600">Love Maths</text>
+    <rect x="870" y="200" width="255" height="315" rx="4" fill="#e6ecf0"/>
+    <g stroke-width="6" fill="#fff">
+      <circle cx="935" cy="255" r="30" stroke="#008000"/>
+      <circle cx="1060" cy="255" r="30" stroke="#0000ff"/>
+      <circle cx="935" cy="325" r="30" stroke="#ffa500"/>
+      <circle cx="1060" cy="325" r="30" stroke="#ff0000"/>
+    </g>
+    <g font-size="28" font-weight="700" text-anchor="middle">
+      <text x="935" y="265" fill="#008000">+</text><text x="1060" y="265" fill="#0000ff">-</text>
+      <text x="935" y="335" fill="#ffa500">x</text><text x="1060" y="335" fill="#ff0000">/</text>
+    </g>
+    <text x="998" y="391" text-anchor="middle" font-size="12">addition  subtraction</text>
+    <text x="998" y="409" text-anchor="middle" font-size="12">multiplication  division</text>
+    <text x="998" y="446" text-anchor="middle" font-size="26">24 + 14 = ?</text>
+    <rect x="955" y="455" width="86" height="36" rx="3" fill="#fff" stroke="#c4cbd0"/>
+    <rect x="948" y="498" width="100" height="34" rx="16" fill="#445361"/>
+    <text x="998" y="520" text-anchor="middle" font-size="11" fill="#fff">SUBMIT</text>
+    <text x="998" y="566" text-anchor="middle" font-size="14">Correct Answers <tspan fill="#008000" font-weight="700">0</tspan></text>
+    <text x="998" y="595" text-anchor="middle" font-size="14">Incorrect Answers <tspan fill="#d00" font-weight="700">0</tspan></text>
+  </g>
+</svg>

@@ -95,7 +95,7 @@ function calculateCorrectAnswer() {
     if (operator === "+") {
         return [operand1 + operand2, "addition"];
     } else if (operator === "-") {
-        return [operand2 - operand1, "subtraction"];
+        return [operand1 - operand2, "subtraction"];
     } else if (operator === "x") {
         return [operand2 * operand1, "multiplication"];
     } else if (operator === "/") {
