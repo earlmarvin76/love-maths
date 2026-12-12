@@ -27,6 +27,7 @@ screenshots of the running page.
 | Answer field name | Inspect the accessibility tree | Number input is named "Your answer" | Pass |
 | Responsive layout | Check 320, 375, 768, and 1280 pixel widths | Page has no horizontal overflow | Pass |
 | Stylesheet | Load the page and inspect its stylesheet | Local CSS loads and is parsed by Chromium | Pass |
+| Design preview iframes | Open `docs/design-preview.html` and inspect its three titled frames | Each frame loads its local SVG; no horizontal overflow at 320, 375, 768, or 1280 pixels | Pass |
 
 All four correct-answer flows completed with four correct answers and zero
 incorrect answers. A separate incorrect-answer check incremented the incorrect
@@ -34,7 +35,8 @@ counter once.
 
 ## Static validation
 
-- **HTML:** W3C Nu checker returned an empty `messages` array for `index.html`.
+- **HTML:** W3C Nu checker returned an empty `messages` array for `index.html`
+  and `docs/design-preview.html`.
 - **JavaScript:** `node --check assets/js/script.js` completed successfully.
 - **CSS:** The W3C CSS validator returned an internal error for the submitted
   stylesheet. No formal CSS-validator pass is claimed; CSS loading and viewport

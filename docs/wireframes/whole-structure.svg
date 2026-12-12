@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1080" role="img" aria-labelledby="title desc">
+  <title id="title">Love Maths whole application structure wireframe</title>
+  <desc id="desc">A three-column map of the HTML document, CSS responsibilities, and JavaScript question and answer flow, with their connections.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#62717d"/>
+    </marker>
+    <style>
+      text { font-family: Arial, sans-serif; fill: #34434e; }
+      .panel { fill: #fff; stroke: #8c9aa4; stroke-width: 2; }
+      .header { fill: #e6ecf0; stroke: #8c9aa4; stroke-width: 1.5; }
+      .node { fill: #f7f9fa; stroke: #a7b1b8; stroke-width: 1.5; }
+      .accent { fill: #edf2f5; stroke: #62717d; stroke-width: 1.5; }
+      .line { fill: none; stroke: #8c9aa4; stroke-width: 2; }
+      .flow { fill: none; stroke: #62717d; stroke-width: 3; marker-end: url(#arrow); }
+      .title { font-size: 32px; font-weight: 700; }
+      .panel-title { font-size: 27px; font-weight: 700; }
+      .label { font-size: 20px; font-weight: 700; }
+      .body { font-size: 18px; }
+      .small { font-size: 17px; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1080" fill="#f3f6f8"/>
+  <text x="50" y="58" class="title">Love Maths - Whole Structure Wireframe</text>
+  <text x="50" y="87" class="body">How index.html, style.css and script.js build and run the arithmetic game</text>
+
+  <rect x="35" y="115" width="495" height="805" rx="12" class="panel"/>
+  <rect x="35" y="115" width="495" height="58" rx="12" class="header"/>
+  <text x="60" y="152" class="panel-title">1. HTML - index.html</text>
+
+  <rect x="70" y="195" width="425" height="58" rx="7" class="accent"/>
+  <text x="90" y="220" class="label">Document head</text>
+  <text x="90" y="241" class="small">metadata, title, favicon, fonts, style.css</text>
+  <path d="M282 253V277" class="line"/>
+
+  <rect x="70" y="277" width="425" height="62" rx="7" class="node"/>
+  <text x="90" y="303" class="label">h1.heading</text>
+  <text x="90" y="326" class="small">logo image + "Love Maths"</text>
+  <path d="M282 339V363" class="line"/>
+
+  <rect x="70" y="363" width="425" height="338" rx="7" class="accent"/>
+  <text x="90" y="391" class="label">.game-area</text>
+  <rect x="95" y="411" width="375" height="88" rx="6" class="node"/>
+  <text x="112" y="438" class="label">.controls-area</text>
+  <text x="112" y="462" class="small">4 buttons: addition, subtraction,</text>
+  <text x="112" y="481" class="small">multiplication, division</text>
+  <rect x="95" y="515" width="375" height="164" rx="6" class="node"/>
+  <text x="112" y="543" class="label">.question-area</text>
+  <text x="112" y="568" class="small">operand1 + operator + operand2</text>
+  <text x="112" y="590" class="small">answer-message + labelled answer-box</text>
+  <text x="112" y="612" class="small">operator/operands updated for each mode</text>
+  <text x="112" y="653" class="small">submit lives in the score area</text>
+
+  <path d="M282 701V724" class="line"/>
+  <rect x="70" y="724" width="425" height="101" rx="7" class="node"/>
+  <text x="90" y="752" class="label">.score-area</text>
+  <text x="90" y="777" class="small">submit-answer button</text>
+  <text x="90" y="800" class="small">correct score + incorrect score</text>
+  <path d="M282 825V847" class="line"/>
+  <rect x="70" y="847" width="425" height="50" rx="7" class="accent"/>
+  <text x="90" y="878" class="small">script.js loaded after page content</text>
+
+  <rect x="552" y="115" width="495" height="805" rx="12" class="panel"/>
+  <rect x="552" y="115" width="495" height="58" rx="12" class="header"/>
+  <text x="577" y="152" class="panel-title">2. CSS - assets/css/style.css</text>
+
+  <rect x="587" y="195" width="425" height="76" rx="7" class="node"/>
+  <text x="607" y="223" class="label">Global and brand</text>
+  <text x="607" y="248" class="small">body, typography, slate text, pale panel</text>
+  <rect x="587" y="287" width="425" height="94" rx="7" class="node"/>
+  <text x="607" y="315" class="label">Page and game layout</text>
+  <text x="607" y="340" class="small">.heading, .logo, .game-area, .question-area</text>
+  <text x="607" y="363" class="small">.controls-area and .score-area</text>
+  <rect x="587" y="397" width="425" height="106" rx="7" class="node"/>
+  <text x="607" y="425" class="label">Controls and states</text>
+  <text x="607" y="450" class="small">.btn variants use operation colours</text>
+  <text x="607" y="473" class="small">:focus-visible outline supports keyboard use</text>
+  <text x="607" y="492" class="small">.visually-hidden labels the answer input</text>
+  <rect x="587" y="519" width="425" height="127" rx="7" class="accent"/>
+  <text x="607" y="547" class="label">Responsive rules</text>
+  <text x="607" y="574" class="small">@media max-width: 414px</text>
+  <text x="607" y="597" class="small">smaller controls and stacked score content</text>
+  <text x="607" y="624" class="small">@media max-width: 320px adjusts spacing</text>
+  <rect x="587" y="662" width="425" height="160" rx="7" class="node"/>
+  <text x="607" y="691" class="label">Styles are applied by HTML selectors</text>
+  <text x="607" y="719" class="small">IDs: #operand1, #operator, #operand2</text>
+  <text x="607" y="742" class="small">IDs: #answer-box, #score, #incorrect</text>
+  <text x="607" y="765" class="small">Classes: .game-area, .question-area, .btn</text>
+  <text x="607" y="795" class="small">CSS changes presentation, not arithmetic logic</text>
+  <rect x="587" y="838" width="425" height="59" rx="7" class="accent"/>
+  <text x="607" y="864" class="small">Responsive behaviour verified at 320-1280px</text>
+  <text x="607" y="884" class="small">with no horizontal overflow in tested widths.</text>
+
+  <rect x="1069" y="115" width="495" height="805" rx="12" class="panel"/>
+  <rect x="1069" y="115" width="495" height="58" rx="12" class="header"/>
+  <text x="1094" y="152" class="panel-title">3. JavaScript - assets/js/script.js</text>
+
+  <rect x="1104" y="195" width="425" height="82" rx="7" class="accent"/>
+  <text x="1124" y="223" class="label">Initialize once</text>
+  <text x="1124" y="247" class="small">DOMContentLoaded + initialization guard</text>
+  <text x="1124" y="267" class="small">delegated clicks + Enter key listener</text>
+  <path d="M1317 277V297" class="flow"/>
+  <rect x="1104" y="297" width="425" height="75" rx="7" class="node"/>
+  <text x="1124" y="326" class="label">Choose a game mode</text>
+  <text x="1124" y="351" class="small">button data-type calls runGame(type)</text>
+  <path d="M1317 372V392" class="flow"/>
+  <rect x="1104" y="392" width="425" height="97" rx="7" class="node"/>
+  <text x="1124" y="421" class="label">Generate and display question</text>
+  <text x="1124" y="447" class="small">random operands 1-25; display function per mode</text>
+  <text x="1124" y="472" class="small">division adjusts operands to a positive integer</text>
+  <path d="M1317 489V509" class="flow"/>
+  <rect x="1104" y="509" width="425" height="77" rx="7" class="accent"/>
+  <text x="1124" y="538" class="label">User answers</text>
+  <text x="1124" y="564" class="small">Submit button or Enter calls checkAnswer()</text>
+  <path d="M1317 586V606" class="flow"/>
+  <rect x="1104" y="606" width="425" height="111" rx="7" class="node"/>
+  <text x="1124" y="635" class="label">Check and score</text>
+  <text x="1124" y="661" class="small">calculateCorrectAnswer() reads the DOM question</text>
+  <text x="1124" y="684" class="small">compare answer; increment correct or incorrect</text>
+  <text x="1124" y="705" class="small">show feedback</text>
+  <path d="M1317 717V737" class="flow"/>
+  <rect x="1104" y="737" width="425" height="89" rx="7" class="accent"/>
+  <text x="1124" y="766" class="label">Next question</text>
+  <text x="1124" y="792" class="small">runGame(previousMode) refreshes the numbers</text>
+  <text x="1124" y="815" class="small">and clears/refocuses the answer input</text>
+  <path d="M1317 826V847" class="flow"/>
+  <rect x="1104" y="847" width="425" height="50" rx="7" class="node"/>
+  <text x="1124" y="878" class="small">DOM scores and question are updated in place</text>
+
+  <path d="M495 550H548" class="flow"/>
+  <text x="503" y="536" class="small">selectors</text>
+  <path d="M495 864C720 953 930 953 1100 865" class="flow"/>
+  <text x="731" y="956" class="small">HTML IDs and data-type values connect user actions to JavaScript</text>
+  <path d="M1069 285C1049 305 1049 355 1069 375" class="flow"/>
+  <text x="1021" y="333" class="small" transform="rotate(-90 1021 333)">responsive styles</text>
+</svg>

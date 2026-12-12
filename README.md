@@ -45,6 +45,19 @@ controls before visual styling.
 
 ![Desktop and mobile wireframes](docs/wireframes/game-layout.svg)
 
+### Whole application structure
+
+This implementation wireframe maps the complete page structure to the
+responsibilities of the three front-end files. Read it left to right: HTML
+provides the elements and IDs, CSS styles those elements and handles breakpoints,
+and JavaScript connects user actions to question generation, answer checking,
+and score updates.
+
+![HTML, CSS, and JavaScript structure wireframe](docs/wireframes/whole-structure.svg)
+
+Open the [design preview page](docs/design-preview.html) to view the diagrams
+inside responsive, titled iframe panels.
+
 ### Mockups
 
 These visual mockups apply the slate and pale blue-grey palette and the four
@@ -129,9 +142,13 @@ The project is deployed with GitHub Pages:
 │   ├── js/script.js
 │   └── images/logo/logo.png
 └── docs/
+    ├── design-preview.html
+    ├── design-preview.css
     ├── mockups/game-layout.svg
     ├── testing/browser-test-results.md
-    └── wireframes/game-layout.svg
+    └── wireframes/
+        ├── game-layout.svg
+        └── whole-structure.svg
 ```
 
 ## Credits
